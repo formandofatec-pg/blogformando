@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ title or "blogformando" }}</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="site-header">
+      <h1 class="site-title">mark’s livejournal</h1>
+      <div class="site-sub">personal journal — posts in chronological order</div>
+    </header>
+    <section class="compose">
+      <div class="compose-hint">Posts são criados via <a href="/admin">painel admin</a></div>
+    </section>
+    <section class="posts">
+      {{ content | safe }}
+    </section>
+  </main>
+  <script src="/js/main.js"></script>
+</body>
+</html>

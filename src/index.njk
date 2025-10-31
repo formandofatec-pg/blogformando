@@ -1,0 +1,15 @@
+---
+layout: "layout.njk"
+---
+
+{% set posts = collections.posts | reverse %}
+
+{% for post in posts %}
+  <article class="post">
+    <div class="timestamp">{{ post.date | date("MMMM d')' }}, {{ post.date | date('yyyy') }} – {{ post.date | date('hh:mm a') }}</div>
+    <h2 class="post-title">{{ post.data.title }}</h2>
+    <div class="post-body">{{ post.templateContent | safe }}</div>
+  </article>
+{% else %}
+  <div class="no-posts">Nenhum post ainda. Use o painel <a href="/admin">/admin</a> para criar.</div>
+{% endfor %}
